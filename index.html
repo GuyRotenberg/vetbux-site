@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VetBux</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="VetBux שולחת ללקוחות המרפאה הווטרינרית תזכורת חיסון בוואטסאפ, מחושבת לכל חיה לפי הפרוטוקול שלכם. הלקוח קובע תור לבד מהקישור, והתור נכנס ישר ליומן. מחיר מייסדים ל-10 מרפאות ראשונות.">
+<meta name="description" content="VetBux שולחת ללקוחות המרפאה הווטרינרית תזכורת חיסון בוואטסאפ, מחושבת לכל חיה לפי הפרוטוקול שלכם. הלקוח קובע תור לבד מהקישור, והתור נכנס ישר ליומן.">
 <meta name="keywords" content="תוכנה למרפאה וטרינרית, תזכורות חיסונים, תזכורת חיסון כלבת, קביעת תור לווטרינר, ניהול מרפאה וטרינרית, תזכורות בוואטסאפ למרפאה, יומן מרפאה וטרינרית">
 <link rel="canonical" href="https://vetbux.com/">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -53,10 +53,10 @@
       "publisher": { "@id": "https://vetbux.com/#org" },
       "offers": {
         "@type": "Offer",
-        "price": "300",
+        "price": "299",
         "priceCurrency": "ILS",
-        "description": "מנוי חודשי למרפאה עם עד שני וטרינרים, לא כולל מע״מ. מחיר מייסדים ל-10 המרפאות הראשונות.",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "300", "priceCurrency": "ILS", "valueAddedTaxIncluded": false, "unitText": "חודש" }
+        "description": "מנוי חודשי למרפאה עם עד שני וטרינרים, לא כולל מע״מ.",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "299", "priceCurrency": "ILS", "valueAddedTaxIncluded": false, "unitText": "חודש" }
       }
     },
     {
@@ -64,7 +64,7 @@
       "mainEntity": [
         { "@type": "Question", "name": "האם VetBux עובדת לצד Rapid Vet?", "acceptedAnswer": { "@type": "Answer", "text": "כן. אפשר להתחיל רק עם התזכורות וקביעת התורים ולהמשיך לעבוד בתוכנה הקיימת. אנחנו מביאים את רשימת הלקוחות, החיות והחיסונים מהמערכת הקודמת." } },
         { "@type": "Question", "name": "מה הלקוח של המרפאה צריך להתקין?", "acceptedAnswer": { "@type": "Answer", "text": "שום דבר. התזכורת מגיעה בוואטסאפ עם כפתור לקביעת תור. הלקוח בוחר שעה פנויה, והתור נכנס ליומן של המרפאה." } },
-        { "@type": "Question", "name": "כמה זה עולה?", "acceptedAnswer": { "@type": "Answer", "text": "300 ₪ + מע״מ לחודש למרפאה (במקום 500 ₪) עם עד שני וטרינרים. ל-10 המרפאות הראשונות שמצטרפות: חודשיים חינם, אחר כך 250 ₪ לחודש עד סוף השנה הראשונה, ואז לפי המחיר הרגיל. הודעות הוואטסאפ מחויבות בנפרד לפי שימוש. אין התחייבות." } },
+        { "@type": "Question", "name": "כמה זה עולה?", "acceptedAnswer": { "@type": "Answer", "text": "299 ₪ + מע״מ לחודש למרפאה עם עד שני וטרינרים. הודעות הוואטסאפ מחויבות בנפרד לפי שימוש. אין התחייבות." } },
         { "@type": "Question", "name": "כמה זמן לוקח להתחיל?", "acceptedAnswer": { "@type": "Answer", "text": "אנחנו מקימים את המרפאה, מביאים את הנתונים ומגדירים איתכם את פרוטוקול החיסונים. התזכורות בוואטסאפ מתחילות לצאת אחרי ש-Meta מאשרת את החשבון העסקי של המרפאה ואת נוסח ההודעות, ורק לפי כללים שאישרתם." } }
       ]
     }
@@ -358,6 +358,7 @@ section { padding-block: 84px; }
 .video-band .lede { color: #cfe5de; }
 .video-frame { border-radius: 18px; overflow: hidden; box-shadow: 0 30px 70px -30px rgb(0 0 0 / .6); background: #000; aspect-ratio: 16 / 9; max-width: 100%; }
 .video-frame video { width: 100%; height: 100%; object-fit: cover; }
+.video-frame video::cue { font-size: clamp(12px, 1.5vw, 20px); }
 .video-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 44px; align-items: center; }
 .video-grid .section-head { margin: 0; }
 @media (max-width: 900px) { .video-grid { grid-template-columns: 1fr; } }
@@ -369,9 +370,7 @@ section { padding-block: 84px; }
 .feature-copy { display: grid; gap: 14px; min-width: 0; }
 .feature-copy p { color: var(--muted); }
 .feature-copy ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 6px; }
-.shot { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--paper); min-width: 0; }
-.shot .bar { display: flex; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
-.shot .bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+.shot { margin: 0; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); background: #09201f; min-width: 0; }
 .shot img { width: 100%; height: auto; }
 @media (max-width: 900px) { .feature { grid-template-columns: 1fr; gap: 22px; } .feature:nth-child(even) .feature-copy { order: 0; } }
 
@@ -384,24 +383,11 @@ section { padding-block: 84px; }
 
 /* pricing */
 .pricing { background: var(--paper); border-block: 1px solid var(--line); }
-.price-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: stretch; }
-.price-card { border-radius: 18px; padding: 32px; display: grid; gap: 16px; align-content: start; }
-.founding { background: var(--teal); color: #f2faf7; position: relative; overflow: hidden; }
-:root[data-theme="dark"] .founding { background: #0f3d36; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .founding { background: #0f3d36; } }
-.founding .tag { justify-self: start; background: #f3c08e; color: #3b2410; font-weight: 700; font-size: .82rem; padding: 4px 12px; border-radius: 999px; }
+.price-card { max-width: 680px; border-radius: 18px; padding: clamp(22px, 5vw, 38px); display: grid; gap: 20px; border: 1px solid var(--line); background: var(--bg); }
 .amount { font: 600 3.4rem/1 var(--display); font-variant-numeric: tabular-nums; }
-.amount small { font: 500 1.05rem var(--body); opacity: .85; }
-.founding ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 6px; }
-.founding .btn { background: #fff; color: #0f4c42; justify-self: start; }
-.regular { border: 1px solid var(--line); background: var(--bg); }
-.regular .amount { color: var(--ink); }
-.regular p, .regular li { color: var(--muted); }
-.regular ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 6px; }
-.seats { display: flex; gap: 6px; flex-wrap: wrap; }
-.seats i { width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid rgb(255 255 255 / .6); }
-.seats i.on { background: #f3c08e; border-color: #f3c08e; }
-@media (max-width: 860px) { .price-grid { grid-template-columns: 1fr; } }
+.amount small { display: block; margin-top: 10px; font: 500 1.05rem var(--body); color: var(--muted); }
+.price-card ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 8px; color: var(--muted); }
+.price-card .btn { justify-self: start; }
 
 /* faq */
 .faq { display: grid; gap: 10px; max-width: 820px; }
@@ -449,7 +435,7 @@ footer a { color: var(--muted); }
       <a href="#pricing">מחיר</a>
       <a href="#faq">שאלות</a>
       <a class="login" href="https://app.vetbux.com/login">כניסה<span class="hide-sm"> למערכת</span></a>
-      <a class="btn btn-primary" href="#join">מרפאה מייסדת</a>
+      <a class="btn btn-primary" href="#join">לתיאום הדגמה</a>
     </nav>
   </div>
 </header>
@@ -462,7 +448,7 @@ footer a { color: var(--muted); }
         <h1 id="hero-title">כל חיסון בזמן.<br><em>בלי לרדוף אחרי אף לקוח.</em></h1>
         <p class="lede">VetBux שולחת ללקוחות של המרפאה תזכורת בוואטסאפ, מחושבת לכל חיה לפי פרוטוקול החיסונים שלכם. הלקוח לוחץ על הכפתור, בוחר שעה פנויה, והתור נכנס ישר ליומן.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="#join">להצטרף כמרפאה מייסדת</a>
+          <a class="btn btn-primary" href="#join">לתיאום הדגמה</a>
           <a class="btn btn-ghost" href="#demo">
             <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
             לראות את המערכת בדקה
@@ -673,13 +659,14 @@ footer a { color: var(--muted); }
         <p class="lede">היום במרפאה, תיק החיה ופנקס החיסונים, הכללים שקובעים מתי יוצאת תזכורת, וקביעת התור מהטלפון של הלקוח. הכול על נתוני דמו.</p>
       </div>
       <div class="video-frame">
-        <video controls preload="metadata" playsinline poster="assets/video-poster.jpg" aria-label="סרטון הדגמה של VetBux, ללא קול" aria-describedby="video-desc">
-          <source src="assets/vetbux-demo.mp4" type="video/mp4">
+        <video controls preload="metadata" playsinline poster="assets/video-poster.jpg?v=2" aria-label="סרטון הדגמה של VetBux" aria-describedby="video-desc">
+          <source src="assets/vetbux-demo.mp4?v=2" type="video/mp4">
+          <track kind="captions" src="assets/vetbux-demo-he.vtt" srclang="he" label="עברית" default>
         </video>
       </div>
       <details class="video-desc" id="video-desc">
         <summary>מה רואים בסרטון (תיאור בטקסט)</summary>
-        <p>הסרטון ללא קול, דקה אחת, על נתוני דמו מומצאים.</p>
+        <p>הסרטון באורך דקה ומציג נתוני דמו מומצאים, עם מוזיקת רקע וכתוביות בעברית.</p>
         <ol>
           <li>דנה מקבלת בוואטסאפ תזכורת: חיסון מתומן לרקס מתקרב, בתאריך 10/12, עם כפתור "לקביעת תור".</li>
           <li>היא לוחצת, בוחרת "חיסון בלבד", תאריך ושעה פנויה, וקובעת לחמישי 26/11 ב-17:30.</li>
@@ -687,7 +674,7 @@ footer a { color: var(--muted); }
           <li>תיק החיה: פנקס החיסונים עם מה שניתן ומתי מגיע הבא.</li>
           <li>כללי החיסון של המרפאה: גיל התחלה, מרווחים ומועדי תזכורת.</li>
           <li>היומן השבועי של הווטרינרית.</li>
-          <li>סיכום: מחיר מייסדים ל-10 המרפאות הראשונות, vetbux.com.</li>
+          <li>מסך סיום: VetBux, מערכת לניהול המרפאה הווטרינרית.</li>
         </ol>
       </details>
     </div>
@@ -697,7 +684,7 @@ footer a { color: var(--muted); }
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">המערכת</span>
-        <h2 id="tour-title">נבנית יחד עם וטרינרית שעובדת במרפאה פעילה</h2>
+        <h2 id="tour-title">כל מה שהצוות צריך ביום עבודה במרפאה</h2>
         <p class="lede">כל מסך נבנה מול עבודה יומיומית במרפאה: מה האסיסטנטית צריכה לראות בבוקר, ומה הווטרינרית צריכה מול החיה על השולחן. כל הצילומים בדף מציגים נתוני דמו מומצאים.</p>
       </div>
 
@@ -707,8 +694,8 @@ footer a { color: var(--muted); }
             <h3>היום במרפאה, במבט אחד</h3>
             <p>התורים של היום, מי כבר הגיע, בקשות לתור שמחכות לאישור ומשימות פתוחות. בלי לחפש בין מסכים.</p>
           </div>
-          <figure class="shot" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
-            <img src="assets/shot-today.jpg" alt="מסך היום במרפאה: רשימת התורים של היום ובקשות שמחכות" width="1600" height="1000" loading="lazy"></figure>
+          <figure class="shot">
+            <img src="assets/tour-today.webp" alt="מסך תכנון היום: רשימת התורים לפי שעה" width="1280" height="780" loading="lazy"></figure>
         </article>
 
         <article class="feature">
@@ -716,8 +703,8 @@ footer a { color: var(--muted); }
             <h3>תיק חיה עם פנקס חיסונים</h3>
             <p>כל חיסון שניתן, מתי מגיע הבא ואיזו תזכורת יצאה. ביקורים, משקל, הערות חשובות וקבצים, באותו מקום.</p>
           </div>
-          <figure class="shot" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
-            <img src="assets/shot-patient.jpg" alt="תיק חיה: פרטי החיה, פנקס החיסונים והביקורים" width="1600" height="1000" loading="lazy"></figure>
+          <figure class="shot">
+            <img src="assets/tour-patient.webp" alt="תיק חיה: היסטוריית החיסונים ומועדי החיסון הבא" width="1280" height="780" loading="lazy"></figure>
         </article>
 
         <article class="feature">
@@ -729,8 +716,8 @@ footer a { color: var(--muted); }
               <li>שינוי בכלל נרשם בהיסטוריה</li>
             </ul>
           </div>
-          <figure class="shot" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
-            <img src="assets/shot-vaccines.jpg" alt="הגדרת כללי חיסון: גיל התחלה, מרווח בין מנות ומועדי תזכורת" width="1600" height="1000" loading="lazy"></figure>
+          <figure class="shot">
+            <img src="assets/tour-vaccines.webp" alt="הגדרת כללי חיסון: גיל התחלה, מרווח בין מנות ומועדי תזכורת" width="1280" height="780" loading="lazy"></figure>
         </article>
 
         <article class="feature">
@@ -738,8 +725,8 @@ footer a { color: var(--muted); }
             <h3>יומן לכל וטרינר</h3>
             <p>שעות עבודה, סוגי ביקור ומשך כל אחד. אתם מחליטים אילו סוגי ביקור פתוחים לקביעה עצמית, וכמה שעות פנויות הלקוח רואה.</p>
           </div>
-          <figure class="shot" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
-            <img src="assets/shot-schedule.jpg" alt="יומן התורים של המרפאה לפי ימים ושעות" width="1600" height="1000" loading="lazy"></figure>
+          <figure class="shot">
+            <img src="assets/tour-schedule.webp" alt="יומן התורים של המרפאה לפי ימים ושעות" width="1280" height="780" loading="lazy"></figure>
         </article>
       </div>
 
@@ -761,31 +748,16 @@ footer a { color: var(--muted); }
       <div class="section-head">
         <span class="eyebrow">מחיר</span>
         <h2 id="pricing-title">מחיר אחד למרפאה. בלי התחייבות.</h2>
-        <p class="lede">כל המחירים לא כוללים מע״מ.</p>
       </div>
-      <div class="price-grid">
-        <div class="price-card founding">
-          <span class="tag">ל-10 המרפאות הראשונות</span>
-          <h3>מרפאה מייסדת</h3>
-          <div class="amount">250 ₪ <small>+ מע״מ לחודש בשנה הראשונה, אחרי חודשיים חינם. אחר כך לפי המחיר הרגיל באותה עת</small></div>
-          <div class="seats" role="img" aria-label="4 מתוך 10 המקומות למרפאות מייסדות כבר שוריינו"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <p style="margin:0;font-size:.92rem;opacity:.9" aria-hidden="true">4 מתוך 10 מקומות כבר שוריינו</p>
-          <ul>
-            <li>אנחנו מקימים את המרפאה ומביאים את הנתונים מהמערכת הקודמת</li>
-            <li>מגדירים איתכם את פרוטוקול החיסונים</li>
-            <li>קו ישיר אלינו בוואטסאפ</li>
-          </ul>
-          <a class="btn" href="#join">לשריין מקום</a>
-        </div>
-        <div class="price-card regular">
-          <h3>מחיר רגיל</h3>
-          <div class="amount"><s style="opacity:.55;font-size:.6em;font-weight:500"><span class="sr-only">במקום </span>500 ₪</s> 300 ₪ <small>+ מע״מ לחודש למרפאה, מחיר השקה</small></div>
-          <ul>
-            <li>מרפאה עם עד שני וטרינרים. מרפאה גדולה יותר מקבלת הצעה</li>
-            <li>הודעות וואטסאפ מחויבות בנפרד, לפי מה שנשלח בפועל</li>
-            <li>ביטול בכל חודש, ואתם מקבלים את כל המידע שלכם</li>
-          </ul>
-        </div>
+      <div class="price-card">
+        <div class="amount"><bdi dir="rtl">299 ₪</bdi> <small>+ מע״מ לחודש למרפאה</small></div>
+        <ul>
+          <li>עד שני וטרינרים. למרפאה גדולה יותר נכין הצעה.</li>
+          <li>הקמת המרפאה, העברת הנתונים והגדרת פרוטוקול החיסונים איתכם</li>
+          <li>הודעות וואטסאפ מחויבות בנפרד לפי שימוש</li>
+          <li>אפשר לבטל בכל חודש ולקבל את כל המידע שלכם</li>
+        </ul>
+        <a class="btn btn-primary" href="#join">לתיאום הדגמה</a>
       </div>
     </div>
   </section>
@@ -822,6 +794,10 @@ footer a { color: var(--muted); }
           <p>רק הצוות שלכם. כל מרפאה מופרדת ברמת מסד הנתונים, ווטרינרים ומנהלים נכנסים עם אימות דו-שלבי. הלקוח רואה רק את החיות שלו ואת השעות הפנויות.</p>
         </details>
         <details>
+          <summary>כמה זה עולה?</summary>
+          <p>299 ₪ + מע״מ לחודש למרפאה עם עד שני וטרינרים. הודעות הוואטסאפ מחויבות בנפרד לפי שימוש. אין התחייבות.</p>
+        </details>
+        <details>
           <summary>ומה אם נרצה להפסיק?</summary>
           <p>מבטלים בכל חודש, בלי קנס. אנחנו מעבירים לכם את כל המידע.</p>
         </details>
@@ -832,7 +808,7 @@ footer a { color: var(--muted); }
   <section id="join" class="pricing" aria-labelledby="join-title">
     <div class="wrap join-grid">
       <div class="section-head">
-        <span class="eyebrow">מרפאה מייסדת</span>
+        <span class="eyebrow">הדגמה</span>
         <h2 id="join-title">נדבר 15 דקות ונראה אם זה מתאים למרפאה שלכם</h2>
         <p class="lede">השאירו פרטים ונחזור אליכם תוך יום עבודה. נראה לכם את המערכת על נתוני דמו ונענה על כל שאלה. אין כאן תשלום ואין התחייבות.</p>
         <div class="contact-alt" id="contact-alt"></div>
@@ -863,7 +839,7 @@ footer a { color: var(--muted); }
         </div>
         <div class="hp" aria-hidden="true"><label for="f-website">אתר אינטרנט</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
         <p class="consent">אין חובה למסור את הפרטים. בשליחת הטופס אתם מבקשים שנחזור אליכם בטלפון או בוואטסאפ לגבי VetBux, ומסכימים שהפרטים יישמרו אצל ספק הטפסים Formspree בארה״ב. לא נשלח דיוור. פרטים ב<a href="#privacy">מדיניות הפרטיות</a>.</p>
-        <button class="btn btn-primary" type="submit">לשריין מקום כמרפאה מייסדת</button>
+        <button class="btn btn-primary" type="submit">בקשת הדגמה</button>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -984,7 +960,7 @@ const CONFIG = {
       return;
     }
     if (CONFIG.whatsappNumber) {
-      const text = `היי, אני ${data.name} ממרפאת ${data.clinic}${data.city ? " ב" + data.city : ""}. אשמח לשמוע על VetBux כמרפאה מייסדת.` +
+      const text = `היי, אני ${data.name} ממרפאת ${data.clinic}${data.city ? " ב" + data.city : ""}. אשמח לתאם הדגמה של VetBux.` +
         (data.software ? `\nתוכנה היום: ${data.software}` : "") + (data.vets ? `\nוטרינרים: ${data.vets}` : "") + `\nטלפון: ${data.phone}`;
       window.open("https://wa.me/" + CONFIG.whatsappNumber + "?text=" + encodeURIComponent(text), "_blank", "noopener");
       status.className = "form-status";
