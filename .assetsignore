@@ -1,0 +1,11 @@
+# Files in the repo that must not be served by the Cloudflare Worker.
+.git
+.assetsignore
+wrangler.jsonc
+CNAME
+.nojekyll
+README.md
+.wrangler
+node_modules
+.gitignore
+worker

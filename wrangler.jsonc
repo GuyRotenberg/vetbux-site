@@ -1,0 +1,15 @@
+// Cloudflare Worker that serves this static site (vetbux.com, www.vetbux.com).
+// Workers Builds deploys it from main. Static files are served directly; worker/index.js only
+// handles paths with no matching file (it maps "/" to index.html).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vetbux-site",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}
