@@ -1,7 +1,7 @@
 // Static files are served directly by Cloudflare. This script runs only for:
 // 1. Paths with no matching file (html_handling is "none", so files such as the Google Search Console
 //    verification page keep their exact .html path, with no redirect). A path ending in "/" serves that
-//    folder's index.html; anything else is a plain 404.
+//    folder's index.html; the same path without the slash redirects to it; anything else is a plain 404.
 // 2. Video files (run_worker_first in wrangler.jsonc), to answer HTTP Range requests with 206.
 //    Safari on iPhone will not play a <video> whose server ignores Range.
 export default {
@@ -14,6 +14,15 @@ export default {
       url.pathname += "index.html";
       const res = await env.ASSETS.fetch(new Request(url, request));
       if (res.ok) return res;
+    } else if (!/\.[a-z0-9]+$/i.test(url.pathname)) {
+      // "/pricing" → 301 to "/pricing/" when that folder has an index.html, so links without the slash work.
+      const probe = new URL(url);
+      probe.pathname += "/index.html";
+      const res = await env.ASSETS.fetch(new Request(probe, { method: "HEAD" }));
+      if (res.ok) {
+        url.pathname += "/";
+        return Response.redirect(url.toString(), 301);
+      }
     }
     return new Response("Not found", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
   },

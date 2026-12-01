@@ -1,0 +1,38 @@
+# VetBux
+
+> VetBux is Israeli software for veterinary clinics. It sends each pet owner a WhatsApp vaccine reminder, calculated per animal from the clinic's own vaccination protocol. The owner taps a link, picks a free slot, and the appointment goes straight into the clinic calendar. Works alongside Rapid Vet, no installation, cancel any month. Price: 299 ILS + VAT per month per clinic (up to two vets).
+
+> VetBux היא תוכנה למרפאות וטרינריות בישראל. היא שולחת ללקוחות המרפאה תזכורת חיסון בוואטסאפ, מחושבת לכל חיה לפי פרוטוקול החיסונים של המרפאה. הלקוח לוחץ על הקישור, בוחר שעה פנויה, והתור נכנס ישר ליומן. עובדת לצד Rapid Vet, בלי התקנה, ביטול בכל חודש. מחיר: 299 ₪ + מע״מ לחודש למרפאה (עד שני וטרינרים).
+
+## What VetBux does
+
+- WhatsApp vaccine reminders (e.g. מתומן for dogs, משושה for cats), timed by rules the clinic sets: starting age, interval between doses, when to send, minimum interval that must not be broken
+- Self-service booking: the pet owner books from a personal link, no phone call needed
+- If the owner hasn't booked after three reminders, a task opens for the staff to call
+- Clinic dashboard: today's appointments, arrivals, pending booking requests, open tasks
+- Animal file with a vaccination booklet (history, next due vaccine, reminders sent)
+- Per-vet calendar
+- Web app plus iOS and Android; Hebrew interface
+- Data import from the clinic's previous system (including Rapid Vet)
+
+## Who it is for
+
+Small and mid-sized veterinary clinics in Israel that want fewer missed vaccinations and fewer phone calls for booking.
+
+## Pricing
+
+- 299 ILS + VAT per month per clinic, up to two vets; custom quote for larger clinics
+- Includes onboarding, data migration and setting up the vaccination protocol
+- WhatsApp messages billed separately by usage
+- No commitment; cancel any month and export all your data
+
+## Links
+
+- [Home page (Hebrew)](https://vetbux.com/): product overview, demo video, pricing, FAQ
+- [How it works](https://vetbux.com/how-it-works/)
+- [Product tour](https://vetbux.com/#tour)
+- [Pricing](https://vetbux.com/pricing/)
+- [FAQ](https://vetbux.com/faq/)
+- [Book a demo](https://vetbux.com/#join)
+- [Log in to the app](https://app.vetbux.com/login)
+- Contact: vetbuxsupport@gmail.com
