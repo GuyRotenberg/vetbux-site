@@ -489,6 +489,9 @@
               <option>1</option><option>2</option><option>3 ומעלה</option>
             </select></div>
         </div>
+        <div id="other-software-field" hidden>
+          <div class="field"><label for="f-other-software">באיזו תוכנה אחרת אתם משתמשים?</label><input id="f-other-software" name="other_software" type="text" disabled></div>
+        </div>
         <div class="hp" aria-hidden="true"><label for="f-website">אתר אינטרנט</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
         <p class="consent">אין חובה למסור את הפרטים. בשליחת הטופס אתם מבקשים שנחזור אליכם בטלפון או בוואטסאפ לגבי VetBux, ומסכימים שהפרטים יישמרו אצל ספק הטפסים Formspree בארה״ב. לא נשלח דיוור. פרטים ב<a href="#privacy">מדיניות הפרטיות</a>.</p>
         <button class="btn btn-primary" type="submit">בקשת הדגמה</button>
@@ -578,6 +581,17 @@ const CONFIG = {
 
   const form = document.getElementById("lead-form");
   const status = document.getElementById("form-status");
+  const software = document.getElementById("f-software");
+  const otherSoftwareField = document.getElementById("other-software-field");
+  const otherSoftware = document.getElementById("f-other-software");
+  function updateOtherSoftware() {
+    const show = software.value === "תוכנה אחרת";
+    otherSoftwareField.hidden = !show;
+    otherSoftware.disabled = !show;
+    if (!show) otherSoftware.value = "";
+  }
+  software.addEventListener("change", updateOtherSoftware);
+  updateOtherSoftware();
   const params = new URLSearchParams(location.search);
   const utm = ["utm_source", "utm_medium", "utm_campaign", "utm_content"].reduce((o, k) => (params.get(k) ? { ...o, [k]: params.get(k) } : o), {});
 
@@ -604,6 +618,7 @@ const CONFIG = {
         const res = await fetch(CONFIG.leadEndpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(lead) });
         if (!res.ok) throw new Error(res.status);
         form.reset();
+        updateOtherSoftware();
         status.className = "form-status";
         status.textContent = "קיבלנו. נחזור אליכם תוך יום עבודה.";
         if (window.fbq) window.fbq("track", "Lead");
@@ -614,7 +629,7 @@ const CONFIG = {
     }
     if (CONFIG.whatsappNumber) {
       const text = `היי, אני ${data.name} ממרפאת ${data.clinic}${data.city ? " ב" + data.city : ""}. אשמח לתאם הדגמה של VetBux.` +
-        (data.software ? `\nתוכנה היום: ${data.software}` : "") + (data.vets ? `\nוטרינרים: ${data.vets}` : "") + `\nטלפון: ${data.phone}`;
+        (data.software ? `\nתוכנה היום: ${data.software}${data.other_software ? ` (${data.other_software.trim()})` : ""}` : "") + (data.vets ? `\nוטרינרים: ${data.vets}` : "") + `\nטלפון: ${data.phone}`;
       window.open("https://wa.me/" + CONFIG.whatsappNumber + "?text=" + encodeURIComponent(text), "_blank", "noopener");
       status.className = "form-status";
       status.textContent = "פתחנו לכם וואטסאפ עם הפרטים. שלחו את ההודעה ונחזור אליכם.";
