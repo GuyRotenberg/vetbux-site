@@ -7,6 +7,7 @@
   "name": "vetbux-site",
   "main": "worker/index.js",
   "compatibility_date": "2026-11-01",
+  "previews": {},
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
