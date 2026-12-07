@@ -7,6 +7,7 @@
 ## What VetBux does
 
 - WhatsApp vaccine reminders (e.g. מתומן for dogs, משושה for cats), timed by rules the clinic sets: starting age, interval between doses, when to send, minimum interval that must not be broken
+- Reminders are sent from the shared VetBux WhatsApp number. Each message identifies the clinic and provides its contact details; pet owners can contact their clinic on its usual number.
 - Self-service booking: the pet owner books from a personal link, no phone call needed
 - If the owner hasn't booked after three reminders, a task opens for the staff to call
 - Clinic dashboard: today's appointments, arrivals, pending booking requests, open tasks
@@ -23,7 +24,7 @@ Small and mid-sized veterinary clinics in Israel that want fewer missed vaccinat
 
 - 299 ILS + VAT per month per clinic, up to two vets; custom quote for larger clinics
 - Includes onboarding, data migration and setting up the vaccination protocol
-- WhatsApp messages billed separately by usage
+- WhatsApp messaging costs are included in the subscription
 - No commitment; cancel any month and export all your data
 
 ## Links
